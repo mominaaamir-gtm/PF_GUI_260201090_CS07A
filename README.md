@@ -18,7 +18,7 @@ A static Pixel Art Gallery Card built in C++ for the Programming Fundamentals GU
 ## Files
 - `main.cpp`: source code
 - `PixelCard`: compiled executable
-- `output.png`: screenshot of the output window
+- `sunflower.jpeg`: screenshot of the output window
 - `README.md`: this file
 
 ## Build and Run (macOS)
